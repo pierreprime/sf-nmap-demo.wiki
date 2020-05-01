@@ -2,7 +2,9 @@
 
 Ndiff compares two XML outputs and prints differences. Human readable and XML format. ndiff tasks are typically sheduled by CRON on UNIX systems. Also used by Zenmap GUI.
 
+```
 ndiff <options> <file1.xml> <file2.xml>
+```
 
 -h : help
 -v : verbose
